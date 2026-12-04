@@ -1,0 +1,17 @@
+PASSGO BACKOFFICE - LARAVEL + MYSQL
+
+1. Ekstrak ZIP.
+2. Pindahkan folder ke C:\laragon\www\
+3. Buka folder project di VS Code.
+4. Terminal:
+   Pastikan Laragon/MySQL aktif dan database passgo tersedia.
+   php artisan serve --host=0.0.0.0 --port=8000
+5. Buka http://127.0.0.1:8000/login dan gunakan kredensial yang kamu atur di .env.
+
+Jangan sertakan atau bagikan file .env.
+
+FRONTOFFICE ANDROID:
+- Backoffice menyimpan data katalog ke MySQL; frontoffice membaca data aktif lewat API Laravel.
+- Endpoint tes: http://127.0.0.1:8000/api/passgo/ping
+- Endpoint wisata: http://127.0.0.1:8000/api/passgo/records/wisata
+- HP dan komputer harus satu jaringan Wi-Fi. Atur passGoApiBaseUrl di Gradle ke IPv4 laptop (ipconfig), lalu izinkan PHP di Windows Firewall untuk jaringan Private.
